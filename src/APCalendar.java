@@ -43,7 +43,7 @@ public class APCalendar {
 
     public static int dayOfWeek(int month, int day, int year) {
         int days = dayOfYear(month, day, year) % 7;
-        return firstDayOfYear(year) + days - 1;
+        return days - 1;
     }
 }
 
